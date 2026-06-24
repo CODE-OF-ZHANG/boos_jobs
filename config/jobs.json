@@ -1,0 +1,233 @@
+{
+  "app": {
+    "package": "com.hpbr.bosszhipin",
+    "activity": "com.hpbr.bosszhipin/.module.launcher.WelcomeActivity",
+    "launch_wait_seconds": 4
+  },
+  "search": {
+    "keywords": [
+      "C++ 开发",
+      "Python 开发",
+      "软件开发",
+      "后端开发",
+      "测试开发",
+      "软件测试",
+      "AI 开发",
+      "人工智能"
+    ],
+    "max_jobs_per_keyword": 200,
+    "max_scrolls_per_keyword": 20,
+    "stop_after_empty_scrolls": 2,
+    "min_card_score": 25
+  },
+  "profile": {
+    "name": "你的姓名",
+    "target_titles": [
+      "C++ 开发",
+      "C/C++ 开发",
+      "Python 开发",
+      "软件开发",
+      "后端开发",
+      "测试开发",
+      "软件测试",
+      "AI 开发",
+      "人工智能",
+      "算法工程师",
+      "机器学习",
+      "大模型"
+    ],
+    "skills": [
+      "C++",
+      "Python",
+      "后端开发",
+      "软件开发",
+      "软件测试",
+      "AI",
+      "MySQL"
+    ]
+  },
+  "filters": {
+    "cities": [
+      "目标城市"
+    ],
+    "salary_min_k": 3,
+    "salary_max_k": 8,
+    "required_keywords_any": [
+      "C++",
+      "C/C++",
+      "Python",
+      "软件",
+      "后端",
+      "测试",
+      "AI",
+      "人工智能",
+      "算法",
+      "机器学习",
+      "深度学习",
+      "大模型"
+    ],
+    "blocked_keywords": [
+      "销售",
+      "电销",
+      "外包驻场",
+      "培训贷",
+      "课程销售",
+      "客服",
+      "运营",
+      "主播",
+      "剪辑",
+      "短视频"
+    ],
+    "blocked_companies": [],
+    "blocked_titles": [
+      "招生",
+      "课程顾问"
+    ]
+  },
+  "auto_send": {
+    "enabled": true,
+    "require_whitelist": true,
+    "whitelist_title_keywords": [
+      "C++",
+      "C/C++",
+      "Python",
+      "软件开发",
+      "后端",
+      "测试开发",
+      "软件测试",
+      "AI",
+      "人工智能",
+      "算法",
+      "机器学习",
+      "深度学习",
+      "大模型"
+    ],
+    "whitelist_company_keywords": [],
+    "min_match_score": 40,
+    "daily_limit": 500,
+    "per_keyword_limit": 50,
+    "min_interval_seconds": 3,
+    "max_interval_seconds": 6,
+    "min_interval_seconds_no_send": 0.8,
+    "max_interval_seconds_no_send": 1.5
+  },
+  "greeting": {
+    "templates": [
+      "老师您好，我是{name}，来自{school}{major}专业。看到贵公司的{job_title}岗位后，我专门了解了公司的业务和岗位要求，感觉与我的技术方向比较匹配。我熟悉{skills}，对相关开发工作很感兴趣。方便的话，烦请您查看我的简历，期待有机会进一步沟通，谢谢老师。"
+    ]
+  },
+  "input": {
+    "mode": "adb_ime",
+    "adb_ime": "com.android.adbkeyboard/.AdbIME",
+    "clear_keyevents": 20
+  },
+  "selectors": {
+    "search_entry_resource_ids": [
+      "com.hpbr.bosszhipin:id/ly_menu",
+      "com.hpbr.bosszhipin:id/search_tip_vf",
+      "com.hpbr.bosszhipin:id/tv_desc",
+      "com.hpbr.bosszhipin:id/searchInputContainerView",
+      "com.hpbr.bosszhipin:id/fl_search_input_container",
+      "com.hpbr.bosszhipin:id/constraintLayout_search_input",
+      "com.hpbr.bosszhipin:id/tv_search_hint"
+    ],
+    "search_entry_texts": [
+      "搜索",
+      "搜索职位",
+      "搜索职位/公司",
+      "搜索职位、公司"
+    ],
+    "search_button_texts": [
+      "搜索"
+    ],
+    "communicate_button_texts": [
+      "立即沟通",
+      "继续沟通",
+      "打招呼",
+      "沟通"
+    ],
+    "chat_input_texts": [
+      "新消息",
+      "请输入",
+      "聊一聊",
+      "输入消息"
+    ],
+    "send_button_texts": [
+      "发送",
+      "发 送",
+      "Send",
+      "send"
+    ],
+    "send_button_resource_ids": [
+      "com.hpbr.bosszhipin:id/tv_send",
+      "com.hpbr.bosszhipin:id/btn_send",
+      "com.hpbr.bosszhipin:id/send",
+      "tv_send",
+      "btn_send"
+    ],
+    "send_button_fallback_tap": {
+      "enabled": true,
+      "prefer_input_row": true,
+      "right_margin_ratio": 0.06,
+      "x_ratio": 0.9,
+      "y_ratio": 0.94
+    },
+    "navigation_texts": [
+      "首页",
+      "消息",
+      "我的",
+      "推荐",
+      "附近",
+      "筛选"
+    ]
+  },
+  "risk_stop_texts": [
+    "验证码",
+    "安全验证",
+    "请完成验证",
+    "登录",
+    "重新登录",
+    "账号异常",
+    "操作频繁",
+    "请稍后再试",
+    "风险"
+  ],
+  "navigation": {
+    "back_steps_from_detail": 1,
+    "back_steps_from_chat": 3,
+    "extra_back_steps_when_not_sent": 0
+  },
+  "waits": {
+    "after_tap_wait_seconds": [
+      0.4,
+      0.8
+    ],
+    "after_input_wait_seconds": [
+      0.5,
+      1
+    ],
+    "send_confirm_wait_seconds": [
+      0.6,
+      1
+    ],
+    "search_result_wait_seconds": [
+      1.8,
+      3
+    ],
+    "detail_wait_seconds": [
+      1,
+      1.8
+    ],
+    "chat_wait_seconds": [
+      1,
+      1.8
+    ],
+    "after_back_wait_seconds": [
+      0.5,
+      1
+    ]
+  },
+  "state": {
+    "path": "data/boss_apply_state.json"
+  }
+}
