@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🤖 Boss Auto Greet
+# 🤖 boos_jobs
 
 **Boss 直聘自动打招呼助手 — 让求职沟通不再错过机会**
 
@@ -17,7 +17,7 @@
 
 ## 🤔 为什么需要这个项目？
 
-求职季每天需要向几十上百个岗位主动打招呼，手动操作既耗时又容易遗漏。**Boss Auto Greet** 通过 ADB 连接安卓手机，自动完成：
+求职季每天需要向几十上百个岗位主动打招呼，手动操作既耗时又容易遗漏。**boos_jobs** 通过 ADB 连接安卓手机，自动完成：
 
 > 🔍 搜索岗位 → 📊 智能评分筛选 → 💬 自动打招呼 → ✅ 追踪已投递状态
 
@@ -51,7 +51,7 @@
 ### 1️⃣ 克隆项目
 
 ```bash
-git clone https://github.com/your-username/boos_jobs.git
+git clone https://github.com/CODE-OF-ZHANG/boos_jobs.git
 cd boos_jobs
 ```
 
@@ -318,7 +318,7 @@ adb shell ime set <原输入法ID>   # 切换回原输入法
 
 ## 🇬🇧 English README
 
-**Boss Auto Greet** — An ADB-powered automation tool for Boss Zhipin (Boss 直聘), the largest job platform in China. It automatically searches positions, evaluates job matches with a multi-factor scoring engine, and sends personalized greetings — so you never miss an opportunity.
+**boos_jobs** — An ADB-powered automation tool for Boss Zhipin (Boss 直聘), the largest job platform in China. It automatically searches positions, evaluates job matches with a multi-factor scoring engine, and sends personalized greetings — so you never miss an opportunity.
 
 ### Key Features
 
@@ -333,7 +333,7 @@ adb shell ime set <原输入法ID>   # 切换回原输入法
 
 ```bash
 # 1. Clone
-git clone https://github.com/your-username/boos_jobs.git
+git clone https://github.com/CODE-OF-ZHANG/boos_jobs.git
 cd boos_jobs
 
 # 2. Install ADBKeyBoard (required for Chinese input)
